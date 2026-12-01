@@ -5,7 +5,7 @@ reparte a los estudiantes entre los buses sin pasar los puestos disponibles y ca
 recorrido de la mañana y el de la tarde, minimizando una combinación de distancia (0.8) y
 tiempo (0.2).
 
-Proyecto integrador de **Diseño y Análisis de Algoritmos (DDYA)** — Escuela Colombiana de
+Proyecto integrador de **Diseño y Análisis de Algoritmos (DDYA)** - Escuela Colombiana de
 Ingeniería Julio Garavito, grupo 05, tercer tercio de 2026-2.
 
 ## Equipo
@@ -93,3 +93,7 @@ El historial refleja el trabajo real, en orden:
 3. Actualización de roles del equipo, caso de negocio y redacción.
 4. Ajustes finales al pitch: correcciones y colores en las diapositivas.
 5. Documentación del repositorio.
+
+*Powered by Claude and OpenCode*
+
+Permitted by the instructor for responsible use and educational purposes.
